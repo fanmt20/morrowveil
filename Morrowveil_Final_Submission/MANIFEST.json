@@ -1,0 +1,117 @@
+[
+  {
+    "file": "AI_AND_LIMITATIONS.md",
+    "bytes": 1040,
+    "sha256": "8902d7ea80df81436916fa929b581df55e784ca014df40dd43464ff54393a7c4"
+  },
+  {
+    "file": "ASSET_REGISTER.csv",
+    "bytes": 9705,
+    "sha256": "50f81faffe915cf6bf98af23e9711752580f6269e84c3aa4b76b90906173522d"
+  },
+  {
+    "file": "ASSET_RIGHTS.md",
+    "bytes": 705,
+    "sha256": "a27a86c236a0652618e76a6c6ce2c5dd7a98133da64df9679f87c4f461875788"
+  },
+  {
+    "file": "Competitive_Research.md",
+    "bytes": 4227,
+    "sha256": "f6bec1a7dd188086579ad2ec14147b95134a81994871699f407fd4bbbae52186"
+  },
+  {
+    "file": "CULTURAL_SOURCES.md",
+    "bytes": 2666,
+    "sha256": "308e99e12ccf282998548ec1fee7181a9ffb2c5d2495f0542b96ea2ed8692728"
+  },
+  {
+    "file": "DEMO_SCRIPT.md",
+    "bytes": 4486,
+    "sha256": "629dac30cd43c0ffad4c4a5c98bb3c3f46f0767cb502c2ac98c398a91c74dac5"
+  },
+  {
+    "file": "HUMAN_TEST_TEMPLATE.md",
+    "bytes": 896,
+    "sha256": "375164e5ac4567c596ea5d012a5a8af7cb644e09e68f5717c883113a523d7e42"
+  },
+  {
+    "file": "IMAGE_PROMPTS.json",
+    "bytes": 4933,
+    "sha256": "b75868952070dd7fc22fa1ac63139ddd822ced1d001b80bf4d462e53fed339ad"
+  },
+  {
+    "file": "Morrowveil_Product_Brief.pdf",
+    "bytes": 1343989,
+    "sha256": "8e7f6fe631f329f59db27aef9da88172cf1907fa490689c201d9d9c2cb2fd076"
+  },
+  {
+    "file": "Product_Iteration.md",
+    "bytes": 1779,
+    "sha256": "1c971d90ef1f47e5cdcfc47d951cd1f760f85318168b53fe79659927859970bb"
+  },
+  {
+    "file": "Public_Reviews.csv",
+    "bytes": 24620,
+    "sha256": "4c9867a5e35e839a2be969423af7dbdba6325f3a6bc39734ad6880bd8a0e55a9"
+  },
+  {
+    "file": "RESEARCH_PUBLICATION.md",
+    "bytes": 668,
+    "sha256": "54dfd6a4ef157ee463668efff3c459c23a59f81f85746fbfa6383e69d523f701"
+  },
+  {
+    "file": "SOURCE_REGISTER.md",
+    "bytes": 4408,
+    "sha256": "313aae98b40e4d13e6a06a6c6332ed0b466d0a39faed1a8646924833010b8db6"
+  },
+  {
+    "file": "Submission_Readme.md",
+    "bytes": 1889,
+    "sha256": "190b1cce762b35ec511d170622ff359c3b7f89fd3b43624b6ea0f5000e3114af"
+  },
+  {
+    "file": "TEST_RESULTS.json",
+    "bytes": 1432,
+    "sha256": "dc7ed1a8357cadeb072fd5b0294513c3d260effec737af184337133d39b9801f"
+  },
+  {
+    "file": "USER_REVIEW_ANALYSIS.md",
+    "bytes": 2840,
+    "sha256": "6ebfcc57a7de555414ea70a6ee672d538d50003adaad51d72ac8d5952cfde24d"
+  },
+  {
+    "file": "charts/category_distribution.png",
+    "bytes": 63307,
+    "sha256": "aa9b01b933d958fd9009bb60129a48e1cd6f1d51f39bb4f1757ad82706485f43"
+  },
+  {
+    "file": "charts/competitor_issues.png",
+    "bytes": 82558,
+    "sha256": "4c205ff602395031755e3ee5ca8770bf4f3c96fbd9cd6e2b192d25abadadf110"
+  },
+  {
+    "file": "charts/sentiment.png",
+    "bytes": 42997,
+    "sha256": "ce0cfc9c732fa430ab68605175dd109e1259c44574f17ecc292f7a2e70084fed"
+  },
+  {
+    "file": "charts/user_needs.png",
+    "bytes": 68955,
+    "sha256": "4da149dce0ac3001422695fc0acb472f96d4309372c57731592bd6171e471cab"
+  },
+  {
+    "file": "screenshots/coffee-desktop.png",
+    "bytes": 1447793,
+    "sha256": "7c01d23ecc8a3f9260f6bff6163a5f2a262c25b84594ff6b2f1d4dd904cc541b"
+  },
+  {
+    "file": "screenshots/tarot-after.png",
+    "bytes": 182977,
+    "sha256": "d3b8a3bcbc64ab2ac21a106be6e85a471cc2d6597b147028657cac0c305ef5e5"
+  },
+  {
+    "file": "screenshots/tarot-before.png",
+    "bytes": 113905,
+    "sha256": "38102bd772de06af425b8e0507bbaa3244d4cbedcd1bf29c6bc85efca44e30cb"
+  }
+]

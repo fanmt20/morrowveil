@@ -1,7 +1,7 @@
 import {chromium} from '@playwright/test';
 import fs from 'node:fs';import crypto from 'node:crypto';
 const base=process.env.TEST_URL||'http://127.0.0.1:4173/morrowveil/';
-const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||(process.platform==='win32'?'C:/Program Files/Google/Chrome/Application/chrome.exe':undefined)});
+const browser=await chromium.launch({proxy:process.env.TEST_PROXY?{server:process.env.TEST_PROXY}:undefined,executablePath:process.env.CHROME_PATH||(process.platform==='win32'?'C:/Program Files/Google/Chrome/Application/chrome.exe':undefined)});
 const p=await browser.newPage({viewport:{width:390,height:844},reducedMotion:'reduce'});p.setDefaultTimeout(6000);p.on('dialog',d=>d.accept());
 const rows=[],errors=[],requests=[],matrix=[];p.on('pageerror',e=>errors.push(e.message));p.on('response',r=>{if(r.status()>=400)requests.push({url:r.url(),status:r.status()})});
 const dir='docs/v1.3/screenshots';fs.mkdirSync(dir,{recursive:true});

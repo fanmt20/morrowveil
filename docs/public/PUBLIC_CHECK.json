@@ -1,0 +1,285 @@
+{
+  "base": "https://fanmt20.github.io/morrowveil/",
+  "homeHTTP": 200,
+  "deployedBundle": "assets/index-CracWKP7.js",
+  "localBundle": "assets/index-CracWKP7.js",
+  "productionBuildMatches": true,
+  "resources": [
+    {
+      "file": "favicon.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/back.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/chariot.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/death.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/devil.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/emperor.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/empress.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/fool.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/hanged-man.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/hermit.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/hierophant.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/high-priestess.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/judgement.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/justice.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/lovers.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/magician.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/moon.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/star.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/strength.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/sun.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/temperance.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/tower.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/wheel-of-fortune.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/tarot/world.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/charms/connection.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/charms/courage.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/charms/growth.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/charms/peace.svg",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/tarot/hero.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/tarot/step-01.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/tarot/step-02.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/tarot/step-03.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/tarot/step-04.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/connection/hero.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/connection/step-01.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/connection/step-02.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/connection/step-03.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/dream/hero.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/dream/step-01.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/dream/step-02.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/dream/step-03.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/coffee/hero.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/coffee/step-01.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/coffee/step-02.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/coffee/step-03.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/coffee/step-04.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/omikuji/hero.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/omikuji/step-01.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/omikuji/step-02.webp",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/ritual-guides/omikuji/step-03.webp",
+      "status": 200,
+      "matchesLocal": true
+    }
+  ],
+  "routes": [
+    {
+      "kind": "tarot",
+      "hashRefresh": true
+    },
+    {
+      "kind": "connection",
+      "hashRefresh": true
+    },
+    {
+      "kind": "dream",
+      "hashRefresh": true
+    },
+    {
+      "kind": "coffee",
+      "hashRefresh": true
+    },
+    {
+      "kind": "omikuji",
+      "hashRefresh": true
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "httpErrors": [],
+  "desktopAndMobileScreenshots": true
+}

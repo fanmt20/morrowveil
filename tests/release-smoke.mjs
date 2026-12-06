@@ -1,6 +1,6 @@
 import {chromium} from '@playwright/test';import fs from 'node:fs';
 const base=process.env.TEST_URL||'http://127.0.0.1:4173/morrowveil/';
-const b=await chromium.launch({executablePath:process.env.CHROME_PATH||(process.platform==='win32'?'C:/Program Files/Google/Chrome/Application/chrome.exe':undefined)});
+const b=await chromium.launch({proxy:process.env.TEST_PROXY?{server:process.env.TEST_PROXY}:undefined,executablePath:process.env.CHROME_PATH||(process.platform==='win32'?'C:/Program Files/Google/Chrome/Application/chrome.exe':undefined)});
 const p=await b.newPage({viewport:{width:390,height:844},reducedMotion:'reduce'});const results=[],errors=[];p.on('pageerror',e=>errors.push(e.message));
 await p.goto(base);await p.evaluate(()=>localStorage.setItem('morrowveil',JSON.stringify({onboarded:true,lang:'en',records:[],charms:[],feedback:[],moods:{}})));await p.reload();
 for(const lang of ['en','ja','ko'])for(const kind of ['tarot','connection','dream','coffee','omikuji']){

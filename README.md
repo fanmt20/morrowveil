@@ -6,7 +6,9 @@
 
 A beginner-friendly space for self-discovery, meaningful connections, and everyday inspiration through interactive divination rituals.
 
-**在线体验：[Morrowveil](https://fanmt20.github.io/morrowveil/) · 当前发布验收进行中**
+**[Live Demo · 在线体验](https://fanmt20.github.io/morrowveil/) · [GitHub仓库](https://github.com/fanmt20/morrowveil)**
+
+V1.3.0 已发布并完成公网核心功能验收。正式提交材料见 [Morrowveil_Final_Submission](Morrowveil_Final_Submission/Submission_Readme.md)。
 
 [两页产品说明 PDF](submission/Morrowveil_Product_Brief.pdf) · [竞品研究](docs/public/Competitive_Research.md) · [两个真实迭代](docs/public/Product_Iteration.md) · [测试与发布状态](docs/public/VALIDATION.md)
 
