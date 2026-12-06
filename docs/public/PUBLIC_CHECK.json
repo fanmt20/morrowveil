@@ -4,6 +4,43 @@
   "deployedBundle": "assets/index-CracWKP7.js",
   "localBundle": "assets/index-CracWKP7.js",
   "productionBuildMatches": true,
+  "homeImages": [
+    {
+      "src": "/morrowveil/assets/ritual-guides/tarot/hero.webp",
+      "complete": true,
+      "width": 1200,
+      "height": 800,
+      "renderedHeight": 190
+    },
+    {
+      "src": "/morrowveil/assets/ritual-guides/connection/hero.webp",
+      "complete": true,
+      "width": 1200,
+      "height": 800,
+      "renderedHeight": 190
+    },
+    {
+      "src": "/morrowveil/assets/ritual-guides/dream/hero.webp",
+      "complete": true,
+      "width": 1200,
+      "height": 800,
+      "renderedHeight": 190
+    },
+    {
+      "src": "/morrowveil/assets/ritual-guides/coffee/hero.webp",
+      "complete": true,
+      "width": 1200,
+      "height": 800,
+      "renderedHeight": 200
+    },
+    {
+      "src": "/morrowveil/assets/ritual-guides/omikuji/hero.webp",
+      "complete": true,
+      "width": 1200,
+      "height": 800,
+      "renderedHeight": 200
+    }
+  ],
   "resources": [
     {
       "file": "favicon.svg",
