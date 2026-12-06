@@ -1,0 +1,13 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import{validDate,zodiac,life,draw,hash,words,cards,qualities,localDate}from '../src/content.ts';
+test('calendar validation',()=>{assert.equal(validDate('2024-02-29'),true);assert.equal(validDate('2025-02-29'),false);assert.equal(validDate('2099-01-01'),false);assert.equal(validDate(''),false)});
+test('sun sign boundaries',()=>{assert.equal(zodiac('2000-01-19'),0);assert.equal(zodiac('2000-01-20'),1);assert.equal(zodiac('2000-12-22'),0)});
+test('stable life path and hash',()=>{assert.equal(life('1990-01-01'),3);assert.equal(hash('2000-01-01'),hash('2000-01-01'))});
+test('draws have no duplicates',()=>{for(let i=0;i<1000;i++)assert.equal(new Set(draw(3)).size,3)});
+test('three locale completeness',()=>{for(const [k,v]of Object.entries(words)){assert.equal(v.length,3,k);v.forEach(s=>assert.ok(s.length,k))}assert.equal(cards.length,22);assert.equal(qualities.length,22)});
+test('local date has local calendar format',()=>assert.match(localDate(),/^\d{4}-\d{2}-\d{2}$/));
+
+import{tarotContent}from'../src/content/tarot.ts';import{questions,extra}from'../src/content/v11.ts';import{validEntry,validStoredData}from'../src/storage.ts';import fs from'node:fs';
+test('22 distinct tarot meanings and artwork',()=>{assert.equal(tarotContent.length,22);for(const key of ['base','self','love','day','action']as const){assert.equal(new Set(tarotContent.map(c=>c[key][0])).size,22);for(const c of tarotContent)assert.ok(c[key].every(s=>s.length>0))}const arts=tarotContent.map(c=>fs.readFileSync('public/'+c.asset,'utf8'));assert.equal(new Set(arts).size,22)});
+test('all new question and UI content has three translations',()=>{for(const values of Object.values(questions))for(const v of values)assert.equal(v.filter(Boolean).length,3);for(const v of Object.values(extra))assert.equal(v.filter(Boolean).length,3)});
+test('old records accepted and malformed storage rejected',()=>{const e={id:'legacy',date:'2026-12-01',type:'tarot',theme:'love',ids:[0,13,21]};assert.ok(validEntry(e));assert.ok(validStoredData({records:[e],charms:[],feedback:[],lang:'en'}));assert.equal(validEntry({...e,ids:[99]}),false);assert.equal(validStoredData({records:'broken'}),false)});
+test('reject records that could crash a report while retaining valid legacy shapes',()=>{const c={id:'c',type:'connection',date:'2026-12-06T12:00:00',theme:'partner',ids:[0,0]};assert.equal(validEntry(c),false);assert.equal(validEntry({...c,nums:[3,9]}),true);assert.equal(validEntry({...c,nums:[0,11]}),false);assert.equal(validEntry({...c,nums:[1]}),false);assert.equal(validEntry({...c,type:'dream',ids:[0],emotions:[99]}),false);assert.equal(validEntry({...c,type:'tarot',theme:'self',ids:[1,1,2]}),false)});
